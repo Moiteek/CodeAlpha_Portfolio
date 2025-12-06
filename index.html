@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammed Mohammed Mamman — Frontend Developer & PWA Specialist</title>
+  <meta name="description" content="Frontend developer specializing in React, Progressive Web Apps, and accessible user interfaces. Based in Nigeria.">
+  
+  <!-- PWA Configuration -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#16a34a">
+  <link rel="icon" href="icons/icon-192.svg" type="image/svg+xml">
+  
+  <!-- Preload Critical Resources -->
+  <link rel="preload" href="style.css" as="style">
+  <link rel="preload" href="script.js" as="script">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Meta for Social Sharing -->
+  <meta property="og:title" content="Mohammed Mamman — Frontend Developer">
+  <meta property="og:description" content="Building fast, accessible web experiences with React & PWA.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="icons/icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <!-- Skip to Main Content for Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Theme Toggle -->
+  <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">
+    <span class="theme-icon" aria-hidden="true">🌙</span>
+    <span class="theme-label">Dark mode</span>
+  </button>
+
+  <!-- Header & Navigation -->
+  <header class="header" role="banner">
+    <div class="container">
+      <nav class="navbar" aria-label="Main navigation">
+        <div class="navbar__brand">
+          <a href="/" class="brand-link" aria-label="Homepage">
+            <img src="icons/icon-192.svg" alt="Mohammed Mamman logo" class="brand-logo" width="48" height="48">
+            <div class="brand-text">
+              <h1 class="brand-name">Mohammed Mohammed Mamman</h1>
+              <p class="brand-tagline">Frontend Developer • PWA • React</p>
+            </div>
+          </a>
+        </div>
+
+        <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+          <span class="hamburger"></span>
+        </button>
+
+        <ul class="nav-menu" id="nav-menu" role="menubar">
+          <li role="none"><a href="#about" role="menuitem" class="nav-link">About</a></li>
+          <li role="none"><a href="#skills" role="menuitem" class="nav-link">Skills</a></li>
+          <li role="none"><a href="#projects" role="menuitem" class="nav-link">Projects</a></li>
+          <li role="none"><a href="#contact" role="menuitem" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" aria-label="Introduction">
+    <div class="container hero__container">
+      <div class="hero__content">
+        <div class="hero__text">
+          <p class="hero__greeting">Hello, I'm</p>
+          <h2 class="hero__title">
+            <span class="text-gradient">Mohammed Mohammed Mamman</span>
+          </h2>
+          <p class="hero__description">
+            I craft <strong>performant</strong>, <strong>accessible</strong> web experiences with modern technologies. 
+            Specializing in React, Progressive Web Apps, and user-centric interfaces.
+          </p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary" aria-label="View my projects">
+              View Projects
+              <span class="btn-icon" aria-hidden="true">→</span>
+            </a>
+            <a href="#contact" class="btn btn--secondary" aria-label="Get in touch">
+              Get in Touch
+            </a>
+          </div>
+        </div>
+        
+        <div class="hero__visual">
+          <div class="avatar" aria-hidden="true">
+            <svg width="280" height="280" viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="280" height="280" rx="32" fill="var(--avatar-bg)"/>
+              <circle cx="140" cy="100" r="48" fill="var(--avatar-circle)" opacity="0.9"/>
+              <rect x="70" y="180" width="140" height="60" rx="16" fill="var(--avatar-rect)" opacity="0.95"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content">
+    <!-- About Section -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__subtitle">Get to know me</span>
+          <h2 id="about-heading" class="section__title">About</h2>
+        </div>
+        
+        <div class="about__content">
+          <p class="about__intro">
+            Hi — I'm <strong>Mohammed Mohammed Mamman</strong>, a passionate frontend developer focused on creating 
+            exceptional digital experiences. I specialize in transforming complex problems into simple, 
+            beautiful, and intuitive solutions.
+          </p>
+          
+          <div class="about__details">
+            <div class="detail-card">
+              <h3 class="detail-card__title">Location</h3>
+              <p class="detail-card__value">Nigeria</p>
+            </div>
+            <div class="detail-card">
+              <h3 class="detail-card__title">Availability</h3>
+              <p class="detail-card__value">Open to opportunities</p>
+            </div>
+            <div class="detail-card">
+              <h3 class="detail-card__title">Focus</h3>
+              <p class="detail-card__value">Frontend & PWA</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section--alt" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="skills-heading" class="section__title">Skills & Expertise</h2>
+          <p class="section__description">Technologies and tools I work with</p>
+        </div>
+        
+        <div class="skills-grid">
+          <article class="skill-card" aria-labelledby="skill-1">
+            <div class="skill-card__icon" aria-hidden="true">⚡</div>
+            <h3 id="skill-1" class="skill-card__title">Frontend Development</h3>
+            <ul class="skill-card__list">
+              <li>HTML5 & Semantic Web</li>
+              <li>CSS3 & Modern Layouts</li>
+              <li>JavaScript (ES6+)</li>
+              <li>TypeScript</li>
+              <li>React & Ecosystem</li>
+            </ul>
+          </article>
+          
+          <article class="skill-card" aria-labelledby="skill-2">
+            <div class="skill-card__icon" aria-hidden="true">🔧</div>
+            <h3 id="skill-2" class="skill-card__title">Development Tools</h3>
+            <ul class="skill-card__list">
+              <li>Git & Version Control</li>
+              <li>Vite & Webpack</li>
+              <li>NPM/Yarn</li>
+              <li>Chrome DevTools</li>
+              <li>VS Code</li>
+            </ul>
+          </article>
+          
+          <article class="skill-card" aria-labelledby="skill-3">
+            <div class="skill-card__icon" aria-hidden="true">🚀</div>
+            <h3 id="skill-3" class="skill-card__title">PWA & Performance</h3>
+            <ul class="skill-card__list">
+              <li>Service Workers</li>
+              <li>Caching Strategies</li>
+              <li>Lighthouse Audits</li>
+              <li>Core Web Vitals</li>
+              <li>Web App Manifest</li>
+            </ul>
+          </article>
+          
+          <article class="skill-card" aria-labelledby="skill-4">
+            <div class="skill-card__icon" aria-hidden="true">🎨</div>
+            <h3 id="skill-4" class="skill-card__title">UI/UX & Design</h3>
+            <ul class="skill-card__list">
+              <li>Responsive Design</li>
+              <li>Accessibility (a11y)</li>
+              <li>Figma Prototyping</li>
+              <li>Design Systems</li>
+              <li>Micro-interactions</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="projects-heading" class="section__title">Featured Projects</h2>
+          <p class="section__description">Showcasing my technical skills and problem-solving approach</p>
+        </div>
+        
+        <div class="projects-grid">
+          <article class="project-card" aria-labelledby="project-1">
+            <div class="project-card__content">
+              <div class="project-card__header">
+                <span class="project-card__category" aria-label="Project category">Portfolio</span>
+                <h3 id="project-1" class="project-card__title">Developer Portfolio</h3>
+              </div>
+              <p class="project-card__description">
+                A responsive, PWA-ready portfolio with dark mode, smooth animations, and optimal performance. 
+                Built with semantic HTML, modern CSS, and vanilla JavaScript.
+              </p>
+              <ul class="project-card__tech" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>PWA</li>
+              </ul>
+              <div class="project-card__actions">
+                <a href="#" class="btn btn--small" aria-label="Live demo of Portfolio project">Live Demo</a>
+                <a href="#" class="btn btn--small btn--outline" aria-label="Source code for Portfolio project">Code</a>
+              </div>
+            </div>
+          </article>
+          
+          <article class="project-card" aria-labelledby="project-2">
+            <div class="project-card__content">
+              <div class="project-card__header">
+                <span class="project-card__category" aria-label="Project category">Web App</span>
+                <h3 id="project-2" class="project-card__title">Image Gallery App</h3>
+              </div>
+              <p class="project-card__description">
+                A performant image gallery with lazy loading, lightbox view, and filtering capabilities. 
+                Focus on accessibility and mobile-first responsive design.
+              </p>
+              <ul class="project-card__tech" aria-label="Technologies used">
+                <li>CSS Grid</li>
+                <li>JavaScript</li>
+                <li>Accessibility</li>
+                <li>Performance</li>
+              </ul>
+              <div class="project-card__actions">
+                <a href="#" class="btn btn--small" aria-label="Live demo of Image Gallery project">Live Demo</a>
+                <a href="#" class="btn btn--small btn--outline" aria-label="Source code for Image Gallery project">Code</a>
+              </div>
+            </div>
+          </article>
+          
+          <article class="project-card" aria-labelledby="project-3">
+            <div class="project-card__content">
+              <div class="project-card__header">
+                <span class="project-card__category" aria-label="Project category">Audio Player</span>
+                <h3 id="project-3" class="project-card__title">Music Player</h3>
+              </div>
+              <p class="project-card__description">
+                Custom audio player with playlist management, progress controls, and keyboard navigation. 
+                Demonstrates advanced DOM manipulation and event handling.
+              </p>
+              <ul class="project-card__tech" aria-label="Technologies used">
+                <li>Web Audio API</li>
+                <li>JavaScript</li>
+                <li>UX Design</li>
+                <li>Event Handling</li>
+              </ul>
+              <div class="project-card__actions">
+                <a href="#" class="btn btn--small" aria-label="Live demo of Music Player project">Live Demo</a>
+                <a href="#" class="btn btn--small btn--outline" aria-label="Source code for Music Player project">Code</a>
+              </div>
+            </div>
+          </article>
+          
+          <article class="project-card" aria-labelledby="project-4">
+            <div class="project-card__content">
+              <div class="project-card__header">
+                <span class="project-card__category" aria-label="Project category">Utility</span>
+                <h3 id="project-4" class="project-card__title">Calculator App</h3>
+              </div>
+              <p class="project-card__description">
+                Feature-rich calculator with arithmetic operations, memory functions, and keyboard support. 
+                Built with clean JavaScript logic and error handling.
+              </p>
+              <ul class="project-card__tech" aria-label="Technologies used">
+                <li>JavaScript</li>
+                <li>Algorithm</li>
+                <li>UI/UX</li>
+                <li>Testing</li>
+              </ul>
+              <div class="project-card__actions">
+                <a href="#" class="btn btn--small" aria-label="Live demo of Calculator project">Live Demo</a>
+                <a href="#" class="btn btn--small btn--outline" aria-label="Source code for Calculator project">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section--alt" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="contact-heading" class="section__title">Let's Connect</h2>
+          <p class="section__description">Interested in collaboration or opportunities? Get in touch!</p>
+        </div>
+        
+        <div class="contact__content">
+          <div class="contact__info">
+            <p class="contact__intro">
+              Currently open to <strong>internships</strong>, <strong>freelance projects</strong>, and 
+              <strong>remote opportunities</strong>. Let's build something amazing together.
+            </p>
+            
+            <address class="contact__details">
+              <div class="contact__item">
+                <span class="contact__label">Email</span>
+                <a href="mailto:moiteekdigitaltech@gmail.com" class="contact__link">moiteekdigitaltech@gmail.com</a>
+              </div>
+              <div class="contact__item">
+                <span class="contact__label">Location</span>
+                <span class="contact__text">Nigeria (Remote)</span>
+              </div>
+            </address>
+          </div>
+          
+          <div class="contact__actions">
+            <a href="#" class="contact-card" aria-label="Download resume">
+              <div class="contact-card__icon" aria-hidden="true">📄</div>
+              <div class="contact-card__content">
+                <h3 class="contact-card__title">Resume</h3>
+                <p class="contact-card__description">Download my CV</p>
+              </div>
+            </a>
+            
+            <a href="http://www.linkedin.com/in/mohammed-mohammed-mamman-088789332" class="contact-card" aria-label="Visit LinkedIn profile">
+              <div class="contact-card__icon" aria-hidden="true">💼</div>
+              <div class="contact-card__content">
+                <h3 class="contact-card__title">LinkedIn</h3>
+                <p class="contact-card__description">Connect professionally</p>
+              </div>
+            </a>
+            
+            <a href="www.github.com/Moiteek" class="contact-card" aria-label="View GitHub profile">
+              <div class="contact-card__icon" aria-hidden="true">👨‍💻</div>
+              <div class="contact-card__content">
+                <h3 class="contact-card__title">GitHub</h3>
+                <p class="contact-card__description">Explore my code</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__brand">
+          <img src="/icons/1.jpg" alt="" class="footer__logo" width="32" height="32" aria-hidden="true">
+          <div>
+            <p class="footer__name">Mohammed Mohammed Mamman</p>
+            <p class="footer__tagline">Frontend Developer & PWA Enthusiast</p>
+          </div>
+        </div>
+        
+        <div class="footer__meta">
+          <p class="footer__copyright">
+            © <span id="current-year"></span> Moiteek Digital Tech. All rights reserved.
+            <span class="footer__note">Built with accessibility in mind.</span>
+          </p>
+          <p class="footer__attribution">
+            <small>Portfolio project for CodeAlpha Internship</small>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js" defer></script>
+</body>
+</html>
